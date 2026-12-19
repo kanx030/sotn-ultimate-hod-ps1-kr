@@ -1,5 +1,7 @@
 # 악마성 드라큘라 X 월하의 야상곡 얼티메이트 (PS1) — 한글 HoD판 v1.0
 
+<p align="center"><img src="images/00_logo.png" width="720" alt="악마성 드라큘라 X 월하의 야상곡 얼티메이트 — 절망의 하모니 MOD 1.0 로고"></p>
+
 <p align="center"><img src="images/01_title.png" width="480" alt="제목 화면"></p>
 
 [SOTN Ultimate (PS1) 한글 패치](https://github.com/kanx030/sotn-ultimate-ps1-kr)에 **하모니 오브 디스페어(HoD)의 영웅 다섯 자리와 시리즈 보스 55**를 더한 비공식 팬 개조판입니다.
