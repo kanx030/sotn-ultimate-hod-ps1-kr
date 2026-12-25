@@ -11,7 +11,7 @@
 >
 > 알카드·리히터·마리아만 하는 기본 한글 패치는 [sotn-ultimate-ps1-kr](https://github.com/kanx030/sotn-ultimate-ps1-kr) 에 있습니다. 이 판은 그 한글판(v2.3) 위에 영웅·보스를 더한 별도 디스크입니다.
 
-**[⬇ 패치 내려받기 (v1.0)](../../releases)** · 원본 v1.5 나 기본 한글판(v2.0~v2.3)이 있으면 한글 HoD판 패처로 바로 만들 수 있습니다. [아래](#패치하는-법)를 보세요.
+**[⬇ 패치 내려받기 (v1.0.1)](../../releases)** · 원본 v1.5 나 기본 한글판(v2.0~v2.3)이 있으면 한글 HoD판 패처로 바로 만들 수 있습니다. [아래](#패치하는-법)를 보세요.
 
 ## 목차
 - [주요 특징](#주요-특징)
@@ -329,13 +329,18 @@
 |---|---|---|
 | 원본 `SOTN Ultimate (PS1 Version) v1.5.bin` | `2FC60A99` | `E96E303B7972CA015F9C98E807B1F19F4FE3EFDCCB80670AD78F8A98DC49EB6D` |
 | 기본 한글판 v2.3 (xdelta 직접 적용 때의 대상) | `AD703426` | `2C0CB769DF20A78AFFD820D95E3942AA2684D3596197FEDD39811D97408F83E9` |
-| 결과: 한글 HoD판 v1.0 | `532F8F9D` | `77BBDC9DEAE7BD07126C06597E7527DB903887116A005EE93C919C1D111827D5` |
-| 결과: 추가 영웅 해금 옵션을 켰을 때 | `38C42744` | `1E989EF824A651645AD8365158A244EFCE22DBC135751D77E31EC0D8BB47AC03` |
+| 결과: 한글 HoD판 v1.0.1 | `55E3BF44` | `15FBAE6EA62367C719AC23775B6F5075E3F8B4AE96F3DE7C42205F1653CFAA39` |
+| 결과: 추가 영웅 해금 옵션을 켰을 때 | `3E08179D` | `ED16D9028BEBCFC200E97E0A2E199A4C8FE5D5B3901C3B9E805B7ADD852A98E2` |
 
 ## 패치하는 법
 
+### v1.0 을 받으신 분
+v1.0 은 악몽 보스 러시에서 바로우 차례에 보스가 없는 옛 방으로 가서 더 진행할 수 없습니다. v1.0.1 에서 고쳤고, 나머지는 같습니다. 메모리카드 세이브는 그대로 씁니다(스테이트는 이어 쓰지 마세요).
+- **패처**: v1.0.1 패처에서 갖고 있는 v1.0 이미지(bin/cue·CHD, 해금 옵션을 켠 것도 됨)를 고르면 v1.0.1 로 올립니다.
+- **작은 패치**: 해금 옵션을 켜지 않은 v1.0 bin(CRC32 `532F8F9D`)이면 `sotn_hod_kr_v1.0.1_from_v1.0.xdelta`(4KB)만 xdelta 로 적용해도 됩니다.
+
 ### 방법 1: 한글 HoD판 패처 (권장)
-1. 릴리스에서 `SOTN_Ultimate_HoD_KR_Patcher_v1.0.zip` 를 받아 풀고, 실행 파일과 `patch`·`tools` 폴더를 같은 곳에 둡니다.
+1. 릴리스에서 `SOTN_Ultimate_HoD_KR_Patcher_v1.0.1.zip` 를 받아 풀고, 실행 파일과 `patch`·`tools` 폴더를 같은 곳에 둡니다.
 2. 실행하고 롬 파일이 있는 폴더를 고릅니다. **bin/cue, CHD, iso** 를 알아서 찾고, 원본 v1.5 인지·기본 한글판 몇 번째 판인지 확인합니다.
 3. 원본이나 기본 한글판이면 기본 한글판 최신(v2.3)을 거쳐 한글 HoD판을 **새 파일로** 만듭니다(갖고 있던 이미지는 그대로 둠). 저장 방식(BIN/CUE 또는 CHD)과 이름을 정하고 [패치 시작]을 누릅니다.
 4. 영웅을 처음부터 쓰고 싶으면 '추가 영웅 다섯 자리를 처음부터 모두 해금'을 체크합니다. 이미 만든 HoD판을 골라 이 옵션만 켜거나 끌 수도 있습니다(그 파일을 바로 바꿈). 옵션을 켜고 저장한 세이브에는 해금이 남습니다. xdelta 로 직접 적용할 때는 이 옵션이 없습니다.
@@ -349,8 +354,8 @@
    - **받는 곳**
      - xdelta UI (윈도우, 창으로 쓰는 프로그램): https://www.romhacking.net/utilities/598/
      - xdelta3 (명령줄, 공식 배포): https://github.com/jmacd/xdelta/releases
-   - **xdelta UI**: 'Apply Patch' 탭 → Patch 에 `sotn_hod_kr_v1.0_from_v2.3.xdelta`, Source File 에 v2.3 bin, Output File 에 `sotn_hod_kr.bin` → 'Patch'.
-   - **xdelta3**: `xdelta3 -d -s sotn_kr.bin sotn_hod_kr_v1.0_from_v2.3.xdelta sotn_hod_kr.bin`
+   - **xdelta UI**: 'Apply Patch' 탭 → Patch 에 `sotn_hod_kr_v1.0.1_from_v2.3.xdelta`, Source File 에 v2.3 bin, Output File 에 `sotn_hod_kr.bin` → 'Patch'.
+   - **xdelta3**: `xdelta3 -d -s sotn_kr.bin sotn_hod_kr_v1.0.1_from_v2.3.xdelta sotn_hod_kr.bin`
 3. 아래 내용을 메모장에 붙여 넣어 `sotn_hod_kr.cue` 로 저장하고, bin 과 같은 폴더에 둔 뒤 cue 로 실행합니다.
 
 ```
