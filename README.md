@@ -1,5 +1,7 @@
 # PS1 악마성 월하의 야상곡 얼티메이트 개조판 절망의 하모니 1.0
 
+> ☕ **[제작 후원하기](https://kanx030.github.io/kr-patches/#support)** — 후원은 다음 패치를 더 빨리, 더 잘 만드는 데 쓰입니다. · [다른 한글패치 보기](https://kanx030.github.io/kr-patches/)
+
 <p align="center"><img src="images/00_logo.png" width="720" alt="악마성 드라큘라 X 월하의 야상곡 얼티메이트 — 절망의 하모니 MOD 1.0 로고"></p>
 
 <p align="center"><img src="images/01_title.png" width="480" alt="제목 화면"></p>
